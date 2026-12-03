@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everstone.co.ae/sitemap.xml
